@@ -17,3 +17,8 @@ A Java and Hibernate ORM project demonstrating core JPA/Hibernate annotations, e
 - **Database:** H2 In-Memory Database
 - **Utilities:** Project Lombok
 - **IDE:** Eclipse IDE
+
+- ## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/student-management-system-hibernate.git](https://github.com/Utkarsh-FSD/student-management-system-hibernate.git)
