@@ -21,4 +21,4 @@ A Java and Hibernate ORM project demonstrating core JPA/Hibernate annotations, e
 - ## How to Run
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Utkarsh-FSD/student-management-system-hibernate.git](https://github.com/Utkarsh-FSD/student-management-system-hibernate.git)
+   git clone [https://github.com/Utkarsh-FSD/hibernate-entity-mapping-h2.git](https://github.com/Utkarsh-FSD/hibernate-entity-mapping-h2.git)
