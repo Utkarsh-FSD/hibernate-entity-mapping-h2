@@ -1,4 +1,6 @@
+# Hibernate02 - Entity Mapping & H2 Database Demo
 
+A Java and Hibernate ORM project demonstrating core JPA/Hibernate annotations, embedded objects, sequence-based ID generation, and an in-memory **H2 database** with a live web console.
 
 ## Features
 - **Entity & Table Mapping:** Maps the `Employee` class to the `Employee_value` table using `@Entity` and `@Table`.
